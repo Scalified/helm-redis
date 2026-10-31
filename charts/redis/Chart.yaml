@@ -1,7 +1,7 @@
 apiVersion: v2
 name: redis
-version: 8.8.3
-appVersion: "8.8.3"
+version: 8.8.4
+appVersion: "8.8.4"
 kubeVersion: ">= 1.13.0"
 description: Redis Helm Chart
 type: application
