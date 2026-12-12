@@ -7,6 +7,34 @@ entries:
         fingerprint: 687D9BE990493C58C0CFBEB65A065879383D7E21
         url: https://keybase.io/scalified/pgp_keys.asc
     apiVersion: v2
+    appVersion: 8.8.6
+    created: "2026-12-12T15:19:55.458799214Z"
+    description: Redis Helm Chart
+    digest: 26156fec091c1cf2c98a1b270ac94c9c0a11e96e5f2d751f42191a75a795d2cc
+    home: https://github.com/Scalified/helm-redis
+    icon: https://scalified.github.io/helm-redis/icon.png
+    keywords:
+    - redis
+    - cache
+    - database
+    - key-value
+    - store
+    kubeVersion: '>= 1.13.0'
+    maintainers:
+    - email: vld.x@hotmail.com
+      name: Vladyslav Baidak
+      url: https://scalified.com
+    name: redis
+    type: application
+    urls:
+    - https://github.com/Scalified/helm-redis/releases/download/redis-8.8.6/redis-8.8.6.tgz
+    version: 8.8.6
+  - annotations:
+      artifacthub.io/category: integration-delivery
+      artifacthub.io/signKey: |
+        fingerprint: 687D9BE990493C58C0CFBEB65A065879383D7E21
+        url: https://keybase.io/scalified/pgp_keys.asc
+    apiVersion: v2
     appVersion: 8.8.5
     created: "2026-12-05T08:45:49.088695193Z"
     description: Redis Helm Chart
@@ -225,4 +253,4 @@ entries:
     urls:
     - https://github.com/Scalified/helm-redis/releases/download/redis-0.0.1/redis-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-05T08:45:49.088729747Z"
+generated: "2026-12-12T15:19:55.458856052Z"
